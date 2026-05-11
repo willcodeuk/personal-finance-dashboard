@@ -1,6 +1,6 @@
 # Personal Finance Dashboard — Excel & Power BI
 
-A self-initiated data analysis project tracking 248 transactions across 3 months of personal spending across Jan–Mar 2026.
+A self-initiated data analysis project tracking personal spending across Jan–Mar 2026.
 
 ## Project Overview
 
